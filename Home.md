@@ -1,11 +1,11 @@
-## Community KC personas, goals and tasks.
+##Community KC personas, goals and tasks.
 
 [2015 National Day of Civic Hacking Presentation](https://github.com/codeforkansascity/civic-project-mapping/blob/gh-pages/artifacts/HackKC2015-CommunityKC-presentation.pdf)
 
-Primary goal for this app -- connecting citizens (Tinder for projects).
+##Primary goal for this app -- connecting citizens 
+(or "Tinder for Projects").
 
 ###Personas
-
 - Shelly (primary) – aspiring citizen, 28, tech savvy 
 - Jon – 60, old hippie, Caucasian, organizer 
 - Gloria -75, African American, community matriarch 
