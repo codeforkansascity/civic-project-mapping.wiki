@@ -4,10 +4,12 @@
 
 Primary goal for this app -- connecting citizens (Tinder for projects).
 
-• Shelly – aspiring citizen, 28, tech savvy 
-• Jon – 60, old hippie, Caucasian, organizer 
-• Gloria -75, African American, community matriarch 
-• 501C3 - Community organization, nonprofit
+#Personas
+
+- Shelly (primary) – aspiring citizen, 28, tech savvy 
+- Jon – 60, old hippie, Caucasian, organizer 
+- Gloria -75, African American, community matriarch 
+- 501C3 - Community organization, nonprofit
 
 Shelly's tasks: 
 - review projects in the neighborhood to see the fit, to join;
