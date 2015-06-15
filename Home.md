@@ -1,8 +1,5 @@
 ##Community KC personas, goals and tasks.
 
-[2015 National Day of Civic Hacking Presentation](https://github.com/codeforkansascity/civic-project-mapping/blob/gh-pages/artifacts/HackKC2015-CommunityKC-presentation.pdf)
-![Whiteboard from hackathon (June 2015)](https://cloud.githubusercontent.com/assets/10410203/8166927/8b202d5e-1360-11e5-973e-8a4224850404.jpg)
-
 ##Primary goal for this app -- connecting citizens 
 (or "Tinder for Projects").
 
@@ -29,3 +26,6 @@
 - add projects to the list
 - keep an eye on the projects.
 
+
+[2015 National Day of Civic Hacking Presentation](https://github.com/codeforkansascity/civic-project-mapping/blob/gh-pages/artifacts/HackKC2015-CommunityKC-presentation.pdf)
+![Whiteboard from hackathon (June 2015)](https://cloud.githubusercontent.com/assets/10410203/8166927/8b202d5e-1360-11e5-973e-8a4224850404.jpg)
